@@ -2,9 +2,32 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import type { Language } from "../page";
 
-export default function Navbar() {
+type NavbarProps = {
+  language: Language;
+  setLanguage: (language: Language) => void;
+};
+
+export default function Navbar({ language, setLanguage }: NavbarProps) {
   const [isOpen, setIsOpen] = useState(false);
+
+  const menuItems =
+    language === "en"
+      ? [
+          { label: "Home", href: "#inicio" },
+          { label: "Services", href: "#servicios" },
+          { label: "Portfolio", href: "#portafolio" },
+          { label: "Videos", href: "#videos" },
+          { label: "Contact", href: "#contacto" },
+        ]
+      : [
+          { label: "Inicio", href: "#inicio" },
+          { label: "Servicios", href: "#servicios" },
+          { label: "Portafolio", href: "#portafolio" },
+          { label: "Videos", href: "#videos" },
+          { label: "Contacto", href: "#contacto" },
+        ];
 
   return (
     <header className="fixed top-0 left-0 z-50 w-full bg-black/40 backdrop-blur-md transition-all duration-500">
@@ -20,58 +43,50 @@ export default function Navbar() {
           />
         </a>
 
-        <nav className="hidden gap-10 text-white/80 md:flex">
-          <a href="#inicio" className="hover:text-white">
-            Inicio
-          </a>
+        <nav className="hidden items-center gap-8 text-white/80 md:flex">
+          {menuItems.map((item) => (
+            <a key={item.href} href={item.href} className="hover:text-white">
+              {item.label}
+            </a>
+          ))}
 
-          <a href="#servicios" className="hover:text-white">
-            Servicios
-          </a>
-
-          <a href="#portafolio" className="hover:text-white">
-            Portafolio
-          </a>
-
-          <a href="#videos" className="hover:text-white">
-            Videos
-          </a>
-
-          <a href="#contacto" className="hover:text-white">
-            Contacto
-          </a>
+          <button
+            onClick={() => setLanguage(language === "en" ? "es" : "en")}
+            className="rounded-full border border-white/30 px-4 py-2 text-xs font-bold uppercase tracking-widest text-white transition hover:bg-white hover:text-black"
+          >
+            {language === "en" ? "ES" : "EN"}
+          </button>
         </nav>
 
-        <button
-          onClick={() => setIsOpen(!isOpen)}
-          className="text-3xl text-white md:hidden"
-        >
-          ☰
-        </button>
+        <div className="flex items-center gap-4 md:hidden">
+          <button
+            onClick={() => setLanguage(language === "en" ? "es" : "en")}
+            className="rounded-full border border-white/30 px-3 py-2 text-xs font-bold uppercase tracking-widest text-white"
+          >
+            {language === "en" ? "ES" : "EN"}
+          </button>
+
+          <button
+            onClick={() => setIsOpen(!isOpen)}
+            className="text-3xl text-white"
+          >
+            ☰
+          </button>
+        </div>
       </div>
 
       {isOpen && (
         <div className="border-t border-white/10 bg-black/95 px-6 py-6 md:hidden">
           <nav className="flex flex-col gap-5 text-white/80">
-            <a onClick={() => setIsOpen(false)} href="#inicio">
-              Inicio
-            </a>
-
-            <a onClick={() => setIsOpen(false)} href="#servicios">
-              Servicios
-            </a>
-
-            <a onClick={() => setIsOpen(false)} href="#portafolio">
-              Portafolio
-            </a>
-
-            <a onClick={() => setIsOpen(false)} href="#videos">
-              Videos
-            </a>
-
-            <a onClick={() => setIsOpen(false)} href="#contacto">
-              Contacto
-            </a>
+            {menuItems.map((item) => (
+              <a
+                key={item.href}
+                onClick={() => setIsOpen(false)}
+                href={item.href}
+              >
+                {item.label}
+              </a>
+            ))}
           </nav>
         </div>
       )}

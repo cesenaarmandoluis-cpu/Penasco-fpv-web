@@ -1,8 +1,34 @@
 "use client";
 
 import { motion } from "framer-motion";
+import type { Language } from "../page";
 
-export default function Hero() {
+type HeroProps = {
+  language: Language;
+};
+
+export default function Hero({ language }: HeroProps) {
+  const text =
+    language === "en"
+      ? {
+          eyebrow: "Luxury Real Estate Media",
+          title: "PEÑASCO FPV",
+          subtitle: "Real Estate Media",
+          description:
+            "We create visual content that helps properties stand out, build trust, and generate more sales.",
+          primary: "View Our Work",
+          secondary: "Request a Quote",
+        }
+      : {
+          eyebrow: "Luxury Real Estate Media",
+          title: "PEÑASCO FPV",
+          subtitle: "Real Estate Media",
+          description:
+            "Creamos contenido visual que hace que las propiedades destaquen, inspiren confianza y generen más ventas.",
+          primary: "Ver Nuestro Trabajo",
+          secondary: "Solicitar Cotización",
+        };
+
   return (
     <section
       id="inicio"
@@ -26,7 +52,7 @@ export default function Hero() {
           transition={{ duration: 1.4 }}
           className="mb-6 text-sm uppercase tracking-[0.6em] text-white/70"
         >
-          Luxury Real Estate Media
+          {text.eyebrow}
         </motion.p>
 
         <motion.h1
@@ -35,16 +61,16 @@ export default function Hero() {
           transition={{ duration: 1.8, delay: 0.4 }}
           className="text-6xl font-bold tracking-tight md:text-[8.5rem]"
         >
-          PEÑASCO FPV
+          {text.title}
         </motion.h1>
 
         <motion.p
           initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.4, delay: 0.9 }}
-          className="mt-8 text-xl text-white/80 md:text-2xl"
+          className="mt-8 text-xl uppercase tracking-[0.35em] text-white/80 md:text-2xl"
         >
-          Photography • Video • Drone • 360 Tours
+          {text.subtitle}
         </motion.p>
 
         <motion.p
@@ -53,8 +79,7 @@ export default function Hero() {
           transition={{ duration: 1.4, delay: 1.2 }}
           className="mx-auto mt-6 max-w-2xl text-white/70"
         >
-          Transformamos propiedades y proyectos en imágenes que venden,
-          inspiran y generan confianza.
+          {text.description}
         </motion.p>
 
         <motion.div
@@ -67,14 +92,14 @@ export default function Hero() {
             href="#portafolio"
             className="rounded-full bg-white px-8 py-4 text-sm font-bold uppercase tracking-widest text-black transition hover:scale-105 hover:bg-white/80"
           >
-            Ver portafolio
+            {text.primary}
           </a>
 
           <a
             href="#contacto"
             className="rounded-full border border-white/50 px-8 py-4 text-sm font-bold uppercase tracking-widest text-white transition hover:scale-105 hover:bg-white hover:text-black"
           >
-            Cotizar ahora
+            {text.secondary}
           </a>
         </motion.div>
       </div>
@@ -84,7 +109,7 @@ export default function Hero() {
         animate={{ opacity: 1, y: 10 }}
         transition={{
           duration: 1.6,
-          delay: 1.2,
+          delay: 2.2,
           repeat: Infinity,
           repeatType: "reverse",
         }}

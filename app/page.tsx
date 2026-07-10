@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Services from "./components/Services";
@@ -7,17 +10,21 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
 
+export type Language = "en" | "es";
+
 export default function Home() {
+  const [language, setLanguage] = useState<Language>("en");
+
   return (
     <>
-      <Navbar />
-      <Hero />
-      <Services />
-      <Portfolio />
-      <Videos />
-      <Contact />
-      <Footer />
-      <WhatsAppButton />
+      <Navbar language={language} setLanguage={setLanguage} />
+      <Hero language={language} />
+      <Services language={language} />
+      <Portfolio language={language} />
+      <Videos language={language} />
+      <Contact language={language} />
+      <Footer language={language} />
+      <WhatsAppButton language={language} />
     </>
   );
 }
