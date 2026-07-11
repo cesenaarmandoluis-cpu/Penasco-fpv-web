@@ -10,26 +10,76 @@ type VideosProps = {
 
 const videos = [
   {
-    titleEn: "Cinematic Video",
-    titleEs: "Video Cinematográfico",
+    titleEn: "Villa Ensueño Tour",
+    titleEs: "Recorrido Villa Ensueño",
     categoryEn: "Real Estate Media",
     categoryEs: "Producción Inmobiliaria",
-    src: "/videos/video-1.mp4",
+    src: "/videos/ensueno-1.mp4",
+    poster: "/portfolio/villa-ensueno.png",
     descriptionEn:
-      "Visual production for properties with a modern, elegant, and professional presentation.",
+      "A cinematic visual tour created to showcase the spaces, atmosphere, and experience of Villa Ensueño.",
     descriptionEs:
-      "Producción visual para mostrar propiedades con una presentación moderna, elegante y profesional.",
+      "Recorrido visual cinematográfico para mostrar los espacios, la atmósfera y la experiencia de Villa Ensueño.",
   },
   {
-    titleEn: "Drone & FPV",
-    titleEs: "Drone y FPV",
-    categoryEn: "Aerial Content",
-    categoryEs: "Contenido Aéreo",
-    src: "/videos/video-2.mp4",
+    titleEn: "Velero 703 Tour",
+    titleEs: "Recorrido Velero 703",
+    categoryEn: "Real Estate Media",
+    categoryEs: "Producción Inmobiliaria",
+    src: "/videos/velero-703.mp4",
+    poster: "/portfolio/velero-703.png",
     descriptionEn:
-      "Aerial shots and dynamic tours to highlight views, location, architecture, and experiences.",
+      "A cinematic visual tour created to showcase the space, atmosphere, and oceanfront lifestyle of Velero 703.",
     descriptionEs:
-      "Tomas aéreas y recorridos dinámicos para resaltar vistas, ubicación, arquitectura y experiencias.",
+      "Recorrido visual cinematográfico para mostrar los espacios, la atmósfera y el estilo de vida frente al mar de Velero 703.",
+  },
+  {
+    titleEn: "Interior Experience",
+    titleEs: "Experiencia Interior",
+    categoryEn: "Vacation Rental Content",
+    categoryEs: "Contenido para Renta Vacacional",
+    src: "/videos/velero-703-2.mp4",
+    poster: "/portfolio/velero-703/1.png",
+    descriptionEn:
+      "Interior video content designed to highlight comfort, design, lighting, and guest experience.",
+    descriptionEs:
+      "Video interior diseñado para destacar comodidad, diseño, iluminación y experiencia del huésped.",
+  },
+  {
+    titleEn: "Ocean View Details",
+    titleEs: "Detalles con Vista al Mar",
+    categoryEn: "Luxury Property Video",
+    categoryEs: "Video de Propiedad de Lujo",
+    src: "/videos/velero-703-3.mp4",
+    poster: "/portfolio/velero-703/17.png",
+    descriptionEn:
+      "Visual content focused on the view, terrace, lifestyle, and unique details of the property.",
+    descriptionEs:
+      "Contenido visual enfocado en la vista, terraza, estilo de vida y detalles únicos de la propiedad.",
+  },
+  {
+    titleEn: "Lifestyle Reel",
+    titleEs: "Reel de Estilo de Vida",
+    categoryEn: "Social Media Content",
+    categoryEs: "Contenido para Redes",
+    src: "/videos/velero-703-4.mp4",
+    poster: "/portfolio/velero-703/24.jpg",
+    descriptionEn:
+      "Short-form video ideal for social media, rental promotion, and property marketing campaigns.",
+    descriptionEs:
+      "Video corto ideal para redes sociales, promoción de renta y campañas de marketing inmobiliario.",
+  },
+  {
+    titleEn: "Property Highlights",
+    titleEs: "Momentos Destacados",
+    categoryEn: "Promotional Video",
+    categoryEs: "Video Promocional",
+    src: "/videos/velero-703-5.mp4",
+    poster: "/portfolio/velero-703/30.jpg",
+    descriptionEn:
+      "A promotional video focused on the strongest visual selling points of the property.",
+    descriptionEs:
+      "Video promocional enfocado en los puntos visuales más fuertes de la propiedad.",
   },
 ];
 
@@ -82,6 +132,7 @@ export default function Videos({ language }: VideosProps) {
             >
               <video
                 src={video.src}
+                poster={video.poster}
                 className="h-[360px] w-full object-cover"
                 controls
                 muted

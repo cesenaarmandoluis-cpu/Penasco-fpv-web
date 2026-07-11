@@ -15,7 +15,7 @@ const projects = [
     categoryEn: "Luxury Condominiums",
     categoryEs: "Condominios de lujo",
     cover: "/portfolio/encantame.png",
-    videos: ["/videos/video-1.mp4"],
+    videos: [],
     images: [
       "/portfolio/encantame.png",
       "/portfolio/encantame/1.png",
@@ -33,7 +33,7 @@ const projects = [
     categoryEn: "Resort & Vacation Properties",
     categoryEs: "Resort y propiedades vacacionales",
     cover: "/portfolio/esmeralda.png",
-    videos: ["/videos/video-2.mp4"],
+    videos: [],
     images: ["/portfolio/esmeralda.png"],
     descriptionEn:
       "Photography and video created to highlight premium spaces, pools, interiors, and vacation experiences.",
@@ -45,15 +45,61 @@ const projects = [
     categoryEn: "Private Residence",
     categoryEs: "Residencia privada",
     cover: "/portfolio/villa-ensueno.png",
-    videos: ["/videos/video-1.mp4"],
+    videos: [],
     images: [
       "/portfolio/villa-ensueno.png",
-      "/portfolio/villa-ensueno/1.png",
       "/portfolio/villa-ensueno/2.png",
       "/portfolio/villa-ensueno/3.png",
-      "/portfolio/villa-ensueno/4.png",
-      "/portfolio/villa-ensueno/5.png",
-      "/portfolio/villa-ensueno/6.png",
+      "/portfolio/villa-ensueno/7.png",
+      "/portfolio/villa-ensueno/8.png",,
+      "/portfolio/villa-ensueno/10.png",
+      "/portfolio/villa-ensueno/12.png",
+      "/portfolio/villa-ensueno/13.png",
+      "/portfolio/villa-ensueno/14.png",
+      "/portfolio/villa-ensueno/16.png",
+      "/portfolio/villa-ensueno/19.png",
+      "/portfolio/villa-ensueno/20.png",
+      "/portfolio/villa-ensueno/21.png",
+      "/portfolio/villa-ensueno/22.png",
+      "/portfolio/villa-ensueno/23.png",
+      "/portfolio/villa-ensueno/24.png",
+      "/portfolio/villa-ensueno/25.png",
+      "/portfolio/villa-ensueno/26.png",
+      "/portfolio/villa-ensueno/27.png",
+      "/portfolio/villa-ensueno/29.png",
+      "/portfolio/villa-ensueno/30.png",
+      "/portfolio/villa-ensueno/31.png",
+      "/portfolio/villa-ensueno/32.png",
+      "/portfolio/villa-ensueno/33.png",
+      "/portfolio/villa-ensueno/35.png",
+      "/portfolio/villa-ensueno/36.png",
+      "/portfolio/villa-ensueno/37.png",
+      "/portfolio/villa-ensueno/38.png",
+      "/portfolio/villa-ensueno/40.png",
+      "/portfolio/villa-ensueno/41.png",
+      "/portfolio/villa-ensueno/42.png",
+      "/portfolio/villa-ensueno/44.png",
+      "/portfolio/villa-ensueno/45.png",
+      "/portfolio/villa-ensueno/46.png",
+      "/portfolio/villa-ensueno/47.png",
+      "/portfolio/villa-ensueno/48.png",
+      "/portfolio/villa-ensueno/49.png",
+      "/portfolio/villa-ensueno/50.png",
+      "/portfolio/villa-ensueno/51.png",
+      "/portfolio/villa-ensueno/52.png",
+      "/portfolio/villa-ensueno/53.png",
+      "/portfolio/villa-ensueno/54.png",
+      "/portfolio/villa-ensueno/55.png",
+      "/portfolio/villa-ensueno/56.png",
+      "/portfolio/villa-ensueno/57.png",
+      "/portfolio/villa-ensueno/58.png",
+      "/portfolio/villa-ensueno/59.png",
+      "/portfolio/villa-ensueno/60.png",
+      "/portfolio/villa-ensueno/61 (1).png",
+      "/portfolio/villa-ensueno/61 (2).png",
+      "/portfolio/villa-ensueno/61 (3).png",
+      "/portfolio/villa-ensueno/61 (4).png",
+      "/portfolio/villa-ensueno/61 (5).png",
     ],
     descriptionEn:
       "Cinematic content created to present a property with elegance, space, and high visual impact.",
@@ -65,29 +111,35 @@ const projects = [
     categoryEn: "Vacation Condominium",
     categoryEs: "Condominio vacacional",
     cover: "/portfolio/velero-703.png",
-    videos: ["/videos/video-2.mp4"],
-  images: [
-  "/portfolio/velero-703.png",
-  "/portfolio/velero-703/1.png",
-  "/portfolio/velero-703/4.png",
-  "/portfolio/velero-703/9.png",
-  "/portfolio/velero-703/17.png",
-  "/portfolio/velero-703/18.png",
-  "/portfolio/velero-703/19.jpg",
-  "/portfolio/velero-703/20.jpg",
-  "/portfolio/velero-703/21.jpg",
-  "/portfolio/velero-703/22.jpg",
-  "/portfolio/velero-703/23.jpg",
-  "/portfolio/velero-703/24.jpg",
-  "/portfolio/velero-703/25.jpg",
-  "/portfolio/velero-703/26.jpg",
-  "/portfolio/velero-703/27.jpg",
-  "/portfolio/velero-703/28.jpg",
-  "/portfolio/velero-703/29.jpg",
-  "/portfolio/velero-703/30.jpg",
-  "/portfolio/velero-703/31.jpg",
-  "/portfolio/velero-703/32.jpg",
-],
+    videos: [
+      "/videos/velero-703.mp4",
+      "/videos/velero-703-2.mp4",
+      "/videos/velero-703-3.mp4",
+      "/videos/velero-703-4.mp4",
+      "/videos/velero-703-5.mp4",
+    ],
+    images: [
+      "/portfolio/velero-703.png",
+      "/portfolio/velero-703/1.png",
+      "/portfolio/velero-703/4.png",
+      "/portfolio/velero-703/9.png",
+      "/portfolio/velero-703/17.png",
+      "/portfolio/velero-703/18.png",
+      "/portfolio/velero-703/19.jpg",
+      "/portfolio/velero-703/20.jpg",
+      "/portfolio/velero-703/21.jpg",
+      "/portfolio/velero-703/22.jpg",
+      "/portfolio/velero-703/23.jpg",
+      "/portfolio/velero-703/24.jpg",
+      "/portfolio/velero-703/25.jpg",
+      "/portfolio/velero-703/26.jpg",
+      "/portfolio/velero-703/27.jpg",
+      "/portfolio/velero-703/28.jpg",
+      "/portfolio/velero-703/29.jpg",
+      "/portfolio/velero-703/30.jpg",
+      "/portfolio/velero-703/31.jpg",
+      "/portfolio/velero-703/32.jpg",
+    ],
     descriptionEn:
       "Professional photography, aerial content, and promotional material for rentals and social media.",
     descriptionEs:
@@ -127,10 +179,10 @@ export default function Portfolio({ language }: PortfolioProps) {
           quote: "Cotizar un Proyecto Similar",
         };
 
-  function openProject(project: (typeof projects)[0]) {
-    setSelectedProject(project);
-    setSelectedImage(project.images[0]);
-  }
+  function function openProject(project: (typeof projects)[0]) {
+  setSelectedProject(project);
+  setSelectedImage(project.images[0] ?? "");
+}
 
   function closeProject() {
     setSelectedProject(null);
@@ -163,6 +215,7 @@ export default function Portfolio({ language }: PortfolioProps) {
                   src={project.cover}
                   alt={project.title}
                   fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover transition duration-700 group-hover:scale-110"
                 />
 
@@ -199,11 +252,11 @@ export default function Portfolio({ language }: PortfolioProps) {
       </div>
 
       {selectedProject && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 px-6 py-10">
-          <div className="relative max-h-[90vh] w-full max-w-6xl overflow-y-auto rounded-3xl border border-white/10 bg-[#080808] p-6">
+        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 px-4 py-8 md:px-6 md:py-10">
+          <div className="relative max-h-[90vh] w-full max-w-6xl overflow-y-auto rounded-3xl border border-white/10 bg-[#080808] p-5 md:p-6">
             <button
               onClick={closeProject}
-              className="absolute right-6 top-6 z-10 rounded-full bg-white px-4 py-2 text-sm font-bold text-black transition hover:bg-white/80"
+              className="absolute right-5 top-5 z-10 rounded-full bg-white px-4 py-2 text-sm font-bold text-black transition hover:bg-white/80"
             >
               {text.close}
             </button>
@@ -215,7 +268,7 @@ export default function Portfolio({ language }: PortfolioProps) {
                   : selectedProject.categoryEs}
               </p>
 
-              <h3 className="mt-3 text-4xl font-bold">
+              <h3 className="mt-3 text-3xl font-bold md:text-4xl">
                 {selectedProject.title}
               </h3>
 
@@ -226,32 +279,35 @@ export default function Portfolio({ language }: PortfolioProps) {
               </p>
             </div>
 
-            <div className="mb-10">
-              <h4 className="mb-4 text-xl font-bold">{text.videos}</h4>
+            {selectedProject.videos.length > 0 && (
+              <div className="mb-10">
+                <h4 className="mb-4 text-xl font-bold">{text.videos}</h4>
 
-              <div className="grid gap-6 md:grid-cols-2">
-                {selectedProject.videos.map((video) => (
-                  <video
-                    key={video}
-                    src={video}
-                    className="h-[320px] w-full rounded-2xl bg-black object-cover"
-                    controls
-                    muted
-                    playsInline
-                    preload="metadata"
-                  />
-                ))}
+                <div className="grid gap-6 md:grid-cols-2">
+                  {selectedProject.videos.map((video) => (
+                    <video
+                      key={video}
+                      src={video}
+                      className="h-[260px] w-full rounded-2xl bg-black object-cover md:h-[320px]"
+                      controls
+                      muted
+                      playsInline
+                      preload="metadata"
+                    />
+                  ))}
+                </div>
               </div>
-            </div>
+            )}
 
             <div>
               <h4 className="mb-4 text-xl font-bold">{text.photos}</h4>
 
-              <div className="relative h-[520px] overflow-hidden rounded-2xl bg-black">
+              <div className="relative h-[320px] overflow-hidden rounded-2xl bg-black md:h-[520px]">
                 <Image
                   src={selectedImage}
                   alt={selectedProject.title}
                   fill
+                  sizes="100vw"
                   className="object-cover"
                 />
               </div>
@@ -271,6 +327,7 @@ export default function Portfolio({ language }: PortfolioProps) {
                       src={image}
                       alt={selectedProject.title}
                       fill
+                      sizes="(max-width: 768px) 50vw, 20vw"
                       className="object-cover"
                     />
                   </button>
