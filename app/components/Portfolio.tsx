@@ -45,18 +45,29 @@ const projects = [
     categoryEn: "Private Residence",
     categoryEs: "Residencia privada",
     cover: "/portfolio/villa-ensueno.png",
-    videos: [],
+    videos: [
+      "https://www.youtube.com/embed/ZMm6KuYX_Ec",
+      "https://www.youtube.com/embed/8tniKgihqJw",
+      "https://www.youtube.com/embed/9IfR4Fbu7_E",
+      "https://www.youtube.com/embed/Yn-pRPQfAwM",
+      "https://www.youtube.com/embed/4IejwBnUbnw",
+    ],
     images: [
       "/portfolio/villa-ensueno.png",
+      "/portfolio/villa-ensueno/1.png",
       "/portfolio/villa-ensueno/2.png",
       "/portfolio/villa-ensueno/3.png",
+      "/portfolio/villa-ensueno/4.png",
       "/portfolio/villa-ensueno/7.png",
-      "/portfolio/villa-ensueno/8.png",,
+      "/portfolio/villa-ensueno/8.png",
+      "/portfolio/villa-ensueno/9.png",
       "/portfolio/villa-ensueno/10.png",
       "/portfolio/villa-ensueno/12.png",
       "/portfolio/villa-ensueno/13.png",
       "/portfolio/villa-ensueno/14.png",
       "/portfolio/villa-ensueno/16.png",
+      "/portfolio/villa-ensueno/17.png",
+      "/portfolio/villa-ensueno/18.png",
       "/portfolio/villa-ensueno/19.png",
       "/portfolio/villa-ensueno/20.png",
       "/portfolio/villa-ensueno/21.png",
@@ -111,13 +122,7 @@ const projects = [
     categoryEn: "Vacation Condominium",
     categoryEs: "Condominio vacacional",
     cover: "/portfolio/velero-703.png",
-    videos: [
-      "/videos/velero-703.mp4",
-      "/videos/velero-703-2.mp4",
-      "/videos/velero-703-3.mp4",
-      "/videos/velero-703-4.mp4",
-      "/videos/velero-703-5.mp4",
-    ],
+    videos: ["https://www.youtube.com/embed/WjMWbXZyBGs"],
     images: [
       "/portfolio/velero-703.png",
       "/portfolio/velero-703/1.png",
@@ -179,10 +184,10 @@ export default function Portfolio({ language }: PortfolioProps) {
           quote: "Cotizar un Proyecto Similar",
         };
 
-  function function openProject(project: (typeof projects)[0]) {
-  setSelectedProject(project);
-  setSelectedImage(project.images[0] ?? "");
-}
+  function openProject(project: (typeof projects)[0]) {
+    setSelectedProject(project);
+    setSelectedImage(project.images[0] ?? "");
+  }
 
   function closeProject() {
     setSelectedProject(null);
@@ -285,15 +290,18 @@ export default function Portfolio({ language }: PortfolioProps) {
 
                 <div className="grid gap-6 md:grid-cols-2">
                   {selectedProject.videos.map((video) => (
-                    <video
+                    <div
                       key={video}
-                      src={video}
-                      className="h-[260px] w-full rounded-2xl bg-black object-cover md:h-[320px]"
-                      controls
-                      muted
-                      playsInline
-                      preload="metadata"
-                    />
+                      className="aspect-video w-full overflow-hidden rounded-2xl bg-black"
+                    >
+                      <iframe
+                        src={video}
+                        title={selectedProject.title}
+                        className="h-full w-full"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowFullScreen
+                      />
+                    </div>
                   ))}
                 </div>
               </div>
@@ -302,15 +310,17 @@ export default function Portfolio({ language }: PortfolioProps) {
             <div>
               <h4 className="mb-4 text-xl font-bold">{text.photos}</h4>
 
-              <div className="relative h-[320px] overflow-hidden rounded-2xl bg-black md:h-[520px]">
-                <Image
-                  src={selectedImage}
-                  alt={selectedProject.title}
-                  fill
-                  sizes="100vw"
-                  className="object-cover"
-                />
-              </div>
+              {selectedImage && (
+                <div className="relative h-[320px] overflow-hidden rounded-2xl bg-black md:h-[520px]">
+                  <Image
+                    src={selectedImage}
+                    alt={selectedProject.title}
+                    fill
+                    sizes="100vw"
+                    className="object-cover"
+                  />
+                </div>
+              )}
 
               <div className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-5">
                 {selectedProject.images.map((image) => (
