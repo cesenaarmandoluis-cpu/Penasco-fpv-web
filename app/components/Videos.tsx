@@ -85,7 +85,116 @@ const videos = [
       "Short-form video ideal for social media, property campaigns, and digital promotion.",
     descriptionEs:
       "Video corto ideal para redes sociales, campañas inmobiliarias y promoción digital.",
-  },
+  },{
+  titleEn: "Hacienda de Peñasco",
+  titleEs: "Hacienda de Peñasco",
+  categoryEn: "Vacation Rental Video",
+  categoryEs: "Video de Renta Vacacional",
+  youtubeUrl: "https://www.youtube.com/embed/1Pqc-zSGpP4",
+  descriptionEn:
+    "Professional video content created to showcase Hacienda de Peñasco, its interiors, amenities, views, and vacation rental experience.",
+  descriptionEs:
+    "Contenido de video profesional creado para mostrar Hacienda de Peñasco, sus interiores, amenidades, vistas y experiencia de renta vacacional.",
+},
+{
+  titleEn: "Hacienda Property Tour",
+  titleEs: "Recorrido Hacienda",
+  categoryEn: "Real Estate Media",
+  categoryEs: "Producción Inmobiliaria",
+  youtubeUrl: "https://www.youtube.com/embed/pnOaenb33s8",
+  descriptionEn:
+    "A visual tour designed to present the property with a clean, elegant, and cinematic style.",
+  descriptionEs:
+    "Recorrido visual diseñado para presentar la propiedad con un estilo limpio, elegante y cinematográfico.",
+},
+{
+  titleEn: "Hacienda Interior Video",
+  titleEs: "Video de Interiores Hacienda",
+  categoryEn: "Property Video",
+  categoryEs: "Video de Propiedad",
+  youtubeUrl: "https://www.youtube.com/embed/F3z87QTLONw",
+  descriptionEn:
+    "Interior video focused on spaces, comfort, design, lighting, and guest experience.",
+  descriptionEs:
+    "Video de interiores enfocado en espacios, comodidad, diseño, iluminación y experiencia del huésped.",
+},
+{
+  titleEn: "Hacienda Amenities",
+  titleEs: "Amenidades Hacienda",
+  categoryEn: "Vacation Rental Content",
+  categoryEs: "Contenido para Renta Vacacional",
+  youtubeUrl: "https://www.youtube.com/embed/LOMpwsDXCIo",
+  descriptionEn:
+    "Video content created to highlight amenities, lifestyle, and the property experience.",
+  descriptionEs:
+    "Contenido de video creado para destacar amenidades, estilo de vida y experiencia de la propiedad.",
+},
+{
+  titleEn: "Hacienda Lifestyle",
+  titleEs: "Estilo de Vida Hacienda",
+  categoryEn: "Social Media Content",
+  categoryEs: "Contenido para Redes",
+  youtubeUrl: "https://www.youtube.com/embed/fRYmfzOIgj8",
+  descriptionEn:
+    "Cinematic content ideal for websites, social media, rental promotion, and digital campaigns.",
+  descriptionEs:
+    "Contenido cinematográfico ideal para página web, redes sociales, promoción de renta y campañas digitales.",
+},
+{
+  titleEn: "Hacienda Highlights",
+  titleEs: "Momentos Destacados Hacienda",
+  categoryEn: "Promotional Video",
+  categoryEs: "Video Promocional",
+  youtubeUrl: "https://www.youtube.com/embed/cyxuGr5uDyw",
+  descriptionEn:
+    "A promotional video focused on the strongest visual selling points of the property.",
+  descriptionEs:
+    "Video promocional enfocado en los puntos visuales más fuertes de la propiedad.",
+},
+{
+  titleEn: "Hacienda Cinematic Tour",
+  titleEs: "Tour Cinematográfico Hacienda",
+  categoryEn: "Cinematic Video",
+  categoryEs: "Video Cinematográfico",
+  youtubeUrl: "https://www.youtube.com/embed/3jVG6U0nVzg",
+  descriptionEn:
+    "Cinematic production created to present the property with elegance and high visual impact.",
+  descriptionEs:
+    "Producción cinematográfica creada para presentar la propiedad con elegancia y alto impacto visual.",
+},
+{
+  titleEn: "Hacienda Rental Promo",
+  titleEs: "Promo de Renta Hacienda",
+  categoryEn: "Rental Marketing",
+  categoryEs: "Marketing para Rentas",
+  youtubeUrl: "https://www.youtube.com/embed/Teviptveysw",
+  descriptionEn:
+    "Video content made to support vacation rental marketing across digital platforms.",
+  descriptionEs:
+    "Contenido de video creado para apoyar el marketing de renta vacacional en plataformas digitales.",
+},
+{
+  titleEn: "Hacienda Social Video",
+  titleEs: "Video Social Hacienda",
+  categoryEn: "Digital Campaign",
+  categoryEs: "Campaña Digital",
+  youtubeUrl: "https://www.youtube.com/embed/K9FTxJXdcdo",
+  descriptionEn:
+    "Video content ready for social media promotion, campaigns, and online visibility.",
+  descriptionEs:
+    "Contenido de video listo para promoción en redes sociales, campañas y visibilidad en línea.",
+},
+{
+  titleEn: "Esmeralda Resorts",
+  titleEs: "Esmeralda Resorts",
+  categoryEn: "Resort & Vacation Property",
+  categoryEs: "Resort y Propiedad Vacacional",
+  youtubeUrl: "https://www.youtube.com/embed/L7fjIT1P1EU",
+  descriptionEn:
+    "Professional video content created to showcase Esmeralda Resorts, its spaces, ocean views, amenities, and vacation lifestyle.",
+  descriptionEs:
+    "Contenido de video profesional creado para mostrar Esmeralda Resorts, sus espacios, vistas al mar, amenidades y estilo de vida vacacional.",
+},
 ];
 
 export default function Videos({ language }: VideosProps) {
