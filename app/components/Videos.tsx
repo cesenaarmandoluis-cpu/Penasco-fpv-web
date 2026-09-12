@@ -9,6 +9,53 @@ type VideosProps = {
 };
 
 const videos = [
+
+  {
+    titleEn: "Sonoran Star 2G102 | Oceanfront Resort Experience",
+    titleEs: "Sonoran Star 2G102 | Experiencia Frente al Mar",
+    categoryEn: "Resort Lifestyle Video",
+    categoryEs: "Video de Estilo Resort",
+    youtubeUrl: "https://www.youtube.com/embed/D7W5pwOXPwg",
+    descriptionEn:
+      "A cinematic resort lifestyle video showcasing Sonoran Star 2G102, ocean views, pools, common areas, dining, fitness amenities, and the vacation rental experience.",
+    descriptionEs:
+      "Video cinematográfico de estilo resort que muestra Sonoran Star 2G102, vistas al mar, albercas, áreas comunes, restaurante, gimnasio y la experiencia de renta vacacional.",
+  },
+  {
+    titleEn: "Sonoran Star 2G102 | Interior Highlights",
+    titleEs: "Sonoran Star 2G102 | Detalles del Interior",
+    categoryEn: "Interior Property Video",
+    categoryEs: "Video Interior de Propiedad",
+    youtubeUrl: "https://www.youtube.com/embed/JU28BCJQPgw",
+    descriptionEn:
+      "A cinematic interior video created to showcase the design, comfort, natural light, and living spaces of Sonoran Star 2G102.",
+    descriptionEs:
+      "Video cinematográfico interior creado para mostrar el diseño, comodidad, luz natural y espacios de Sonoran Star 2G102.",
+  },
+  {
+    titleEn: "Sonoran Star 2G102 | Condo Walkthrough",
+    titleEs: "Sonoran Star 2G102 | Recorrido del Condo",
+    categoryEn: "Vacation Rental Video",
+    categoryEs: "Video de Renta Vacacional",
+    youtubeUrl: "https://www.youtube.com/embed/G87IIliE9nk",
+    descriptionEn:
+      "A clean walkthrough video focused on the interiors, layout, and vacation rental experience of Sonoran Star 2G102.",
+    descriptionEs:
+      "Recorrido limpio enfocado en los interiores, distribución y experiencia de renta vacacional de Sonoran Star 2G102.",
+  },
+
+  // aquí abajo siguen los demás videos
+  {
+  titleEn: "Sonoran Star 2G102 | Oceanfront Resort Experience",
+  titleEs: "Sonoran Star 2G102 | Experiencia Frente al Mar",
+  categoryEn: "Resort Lifestyle Video",
+  categoryEs: "Video de Estilo Resort",
+  youtubeUrl: "https://www.youtube.com/embed/D7W5pwOXPwg",
+  descriptionEn:
+    "A cinematic resort lifestyle video showcasing Sonoran Star 2G102, ocean views, pools, common areas, dining, fitness amenities, and the vacation rental experience.",
+  descriptionEs:
+    "Video cinematográfico de estilo resort que muestra Sonoran Star 2G102, vistas al mar, albercas, áreas comunes, restaurante, gimnasio y la experiencia de renta vacacional.",
+},
   {
     titleEn: "Real Estate Showcase",
     titleEs: "Presentación Inmobiliaria",
@@ -237,7 +284,7 @@ export default function Videos({ language }: VideosProps) {
         <div className="grid gap-8 md:grid-cols-2">
           {videos.map((video, index) => (
             <motion.article
-              key={video.youtubeUrl}
+              key={`${video.youtubeUrl}-${index}`}
               initial={{ opacity: 0, y: 60 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}

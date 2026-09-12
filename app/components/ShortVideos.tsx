@@ -10,6 +10,20 @@ type ShortVideosProps = {
 
 const shortVideos = [
   {
+  titleEn: "Sonoran Star 2G102 | Interior Reel",
+  titleEs: "Sonoran Star 2G102 | Reel Interior",
+  categoryEn: "Social Media Reel",
+  categoryEs: "Reel para Redes",
+  youtubeUrl: "https://www.youtube.com/embed/HTsRzGFDcoU",
+},
+{
+  titleEn: "Sonoran Star 2G102 | Property Reel",
+  titleEs: "Sonoran Star 2G102 | Reel de Propiedad",
+  categoryEn: "Vertical Content",
+  categoryEs: "Contenido Vertical",
+  youtubeUrl: "https://www.youtube.com/embed/oNAwV-Z1ECw",
+},
+  {
     titleEn: "Short-Form Reel",
     titleEs: "Reel Corto",
     categoryEn: "Social Media Content",
