@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: "PEÑASCO FPV | Foto, Video, Drone y 360 Tours",
   description:
     "Producción audiovisual profesional en Puerto Peñasco: fotografía inmobiliaria, video cinematográfico, tomas con drone, FPV y recorridos 360 para casas, condominios, hoteles y negocios.",
+  other: {
+    "business-profile-verification": "2QcAgj_G4-qvMXbM-CT8EHaQyfHRcU7q0EJUwnR7yKU",
+  },
 };
 export default function RootLayout({
   children,
